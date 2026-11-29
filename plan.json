@@ -364,8 +364,8 @@
      "workout": "35' UT2, 20' UT1",
      "team": "",
      "rate": "r18–20",
-     "coachAm": "",
-     "coachPm": "",
+     "coachAm": "Sophie Westfield",
+     "coachPm": "Kari Hughes",
      "coachAdaptive": "",
      "erg": [
       {
@@ -384,8 +384,8 @@
      "workout": "4×8' AT /2'",
      "team": "",
      "rate": "r20–30",
-     "coachAm": "",
-     "coachPm": "",
+     "coachAm": "Kari Hughes",
+     "coachPm": "Sophie Westfield",
      "coachAdaptive": "",
      "erg": [
       {
@@ -407,24 +407,34 @@
      "coachAm": "Uncoached",
      "coachPm": "",
      "coachAdaptive": "",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2, BW",
+       "url": "https://workout.ergdata.com/shared/jmobn5fr"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
     {
      "n": 4,
      "label": "#4 (Sat Dec 5)",
-     "kind": "Saturday team",
+     "kind": "TR",
      "focus": "",
      "workout": "8 x 500m / 2'30\" pace: goal 2k - 1",
      "team": "mixed teams, switching ergs, closest to goal wins",
      "rate": "r26–30",
-     "coachAm": "",
+     "coachAm": "Sophie Westfield",
      "coachPm": "",
      "coachAdaptive": "",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "TR",
+       "url": "https://workout.ergdata.com/shared/cucwzoy7"
+      }
+     ],
+     "form": "https://forms.gle/RWJiY6xCqcQ1tML56",
+     "formLabel": "8 x 500m"
     }
    ]
   },
@@ -1785,47 +1795,62 @@
     {
      "n": 1,
      "label": "#1",
-     "kind": "UT1, BW",
-     "focus": "",
-     "workout": "20' UT1 + 20' body-weight circuit",
+     "kind": "UT1, AT",
+     "focus": "Catch",
+     "workout": "20' UT1 + 2 x 8' AT",
      "team": "",
-     "rate": "r20 - 22",
-     "coachAm": "",
-     "coachPm": "",
-     "coachAdaptive": "",
-     "erg": [],
+     "rate": "r20 - 26",
+     "coachAm": "Pascal Evans",
+     "coachPm": "Kari Hughes",
+     "coachAdaptive": "Evan Rea",
+     "erg": [
+      {
+       "label": "UT1, AT",
+       "url": "https://workout.ergdata.com/shared/vnezwmbh"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
     {
      "n": 2,
      "label": "#2",
-     "kind": "UT2",
+     "kind": "UT2, TR",
      "focus": "",
-     "workout": "2×20' UT2 /2'",
+     "workout": "2×20' UT2 /2' + 7 x (35\" on / 15\" off) r 26 28 30",
      "team": "",
-     "rate": "r18–20",
+     "rate": "r18–30",
      "coachAm": "",
-     "coachPm": "",
-     "coachAdaptive": "",
-     "erg": [],
+     "coachPm": "Kari Hughes",
+     "coachAdaptive": "Kristin Conlin",
+     "erg": [
+      {
+       "label": "UT2, TR",
+       "url": "https://workout.ergdata.com/shared/6ps3hmo8"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
     {
      "n": 3,
      "label": "#3 (Sat Dec 5)",
-     "kind": "Saturday team",
+     "kind": "TR",
      "focus": "",
      "workout": "8 x 500m / 3'30\" pace: goal 2k - 1",
      "team": "mixed teams, switching ergs, closest to goal wins",
      "rate": "r26–30",
-     "coachAm": "",
+     "coachAm": "Sophie Westfield",
      "coachPm": "",
      "coachAdaptive": "",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "TR",
+       "url": "https://workout.ergdata.com/shared/cucwzoy7"
+      }
+     ],
+     "form": "https://forms.gle/RWJiY6xCqcQ1tML56",
+     "formLabel": "8 x 500m"
     }
    ]
   },
