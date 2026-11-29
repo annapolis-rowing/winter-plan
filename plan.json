@@ -359,22 +359,27 @@
     {
      "n": 1,
      "label": "#1",
-     "kind": "UT2",
-     "focus": "",
+     "kind": "UT2/UT1",
+     "focus": "Catch",
      "workout": "35' UT2, 20' UT1",
      "team": "",
      "rate": "r18–20",
      "coachAm": "",
      "coachPm": "",
      "coachAdaptive": "",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2/UT1",
+       "url": "https://workout.ergdata.com/shared/cawdccsk"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
     {
      "n": 2,
      "label": "#2",
-     "kind": "Threshold",
+     "kind": "AT",
      "focus": "",
      "workout": "4×8' AT /2'",
      "team": "",
@@ -382,9 +387,14 @@
      "coachAm": "",
      "coachPm": "",
      "coachAdaptive": "",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "AT",
+       "url": "https://workout.ergdata.com/shared/8deyl3dp"
+      }
+     ],
+     "form": "https://forms.gle/rqQ3DSBFywQ3SgAx5",
+     "formLabel": "4 x 8'"
     },
     {
      "n": 3,
