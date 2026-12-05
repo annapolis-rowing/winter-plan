@@ -447,7 +447,7 @@
     {
      "n": 1,
      "label": "#1",
-     "kind": "UT2",
+     "kind": "UT2, UT1",
      "focus": "",
      "workout": "45' UT2, 15' UT1",
      "team": "",
@@ -455,7 +455,12 @@
      "coachAm": "Sophie Westfield",
      "coachPm": "Pascal Evans",
      "coachAdaptive": "",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2, UT1",
+       "url": "https://workout.ergdata.com/shared/urnmbrp8"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
@@ -1129,8 +1134,8 @@
      "label": "#4 (Sat Feb 20)",
      "kind": "Saturday team",
      "focus": "",
-     "workout": "Pyramid 1-2-3-4-3-2-1' at TR /1'",
-     "team": "Team pyramid on one clock",
+     "workout": "",
+     "team": "",
      "rate": "1–2' r28–34 / 3–4' r26–30",
      "coachAm": "",
      "coachPm": "",
@@ -1863,24 +1868,29 @@
     {
      "n": 1,
      "label": "#1",
-     "kind": "UT2, BW",
+     "kind": "UT2, AT",
      "focus": "",
-     "workout": "30' UT2 + 20' body-weight circuit",
+     "workout": "30' UT2 + 12' AT",
      "team": "",
      "rate": "r18–20",
      "coachAm": "Pascal Evans",
      "coachPm": "Pascal Evans",
      "coachAdaptive": "Evan Rea",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2, AT",
+       "url": "https://workout.ergdata.com/shared/hah5yyxh"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
     {
      "n": 2,
      "label": "#2",
-     "kind": "UT2",
+     "kind": "UT2, UT1, TR",
      "focus": "",
-     "workout": "45' UT2",
+     "workout": "35' UT2, 10' UT1, 3 x (2' on, 1' paddle) r 26 28 26",
      "team": "",
      "rate": "r18–20",
      "coachAm": "",
