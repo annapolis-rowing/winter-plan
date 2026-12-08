@@ -152,6 +152,171 @@
   ],
   "adaptiveCoach": ""
  },
+ "comp-6-2": {
+  "tab": "Comp Wk6 Wo2",
+  "erg": [
+   {
+    "label": "AT",
+    "url": "https://workout.ergdata.com/shared/k8efp96a"
+   }
+  ],
+  "coach": [
+   "am Sophie Westfield",
+   "pm Kari Hughes"
+  ],
+  "focus": "Hip Swinge",
+  "type": "AT",
+  "dynamic": [
+   "10 jumping jacks",
+   "10 seal jacks",
+   "10 pancakes",
+   "10 arm circles (5 forward, 5 back)",
+   "10 monkeys",
+   "10 I's",
+   "10 Y's",
+   "10 T's",
+   "10 Windmills",
+   "10 Around the Worlds",
+   "10 sit, spin, reach (5 each side)",
+   "10 kicks (each side)",
+   "10 Spidermans",
+   "10 push ups"
+  ],
+  "dynamicLink": "https://drive.google.com/file/d/1Y63MDfROopiRK4V9vX1bb-Rbu7gB4y7X/view",
+  "video": "https://app.coachnow.io/i/b7d058bb74/02be",
+  "form": "https://forms.gle/sQKrb9LEXUH8bVvP7",
+  "warmup": [
+   {
+    "t": "1' @ 18 - 20 @ 1/2 pressure",
+    "i": 0
+   },
+   {
+    "t": "Reverse pick drill x 10 strokes",
+    "i": 0
+   },
+   {
+    "t": "top 1/4, top 1/2, legs only, legs + hips, full stroke",
+    "i": 1
+   },
+   {
+    "t": "focus: suspension from the catch",
+    "i": 1
+   },
+   {
+    "t": "2' @ 20 - 22 @ 2/3 pressure",
+    "i": 0
+   },
+   {
+    "t": "2' @ 22 - 24",
+    "i": 0
+   },
+   {
+    "t": "4 x 15 on / 5 paddle @ 26 , 28, 30, 32",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   }
+  ],
+  "workout": [
+   {
+    "t": "3 x 12 AT (Choppy, single words or short phrases. You can manage 2 to 3 words at a time) RPE 7-8",
+    "i": 0
+   },
+   {
+    "t": "3 x 12':  2', 4', 3', 2', 1'",
+    "i": 0
+   },
+   {
+    "t": "P1/P3 @ 22, 24, 26, 28, 30",
+    "i": 1
+   },
+   {
+    "t": "P2 @ 24, 26, 28, 30, 32",
+    "i": 1
+   },
+   {
+    "t": "rest = 5'",
+    "i": 0
+   }
+  ],
+  "cooldown": [
+   {
+    "t": "5' cooldown on erg",
+    "i": 0
+   },
+   {
+    "t": "Post-cool down Stretch",
+    "i": 1
+   },
+   {
+    "t": "Hold the movements for 30 seconds",
+    "i": 1
+   },
+   {
+    "t": "1. Shoulder cross body stretch (https://www.youtube.com/shorts/aIq0fLi8iak)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/aIq0fLi8iak"
+   },
+   {
+    "t": "2. Tricep stretch (https://www.youtube.com/watch?v=zzvDO56B0HE)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zzvDO56B0HE"
+   },
+   {
+    "t": "3. Triangle stretch (https://www.youtube.com/watch?v=hY6cmXdq-Sw)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=hY6cmXdq-Sw"
+   },
+   {
+    "t": "4. Downward dog (https://www.youtube.com/shorts/YtMP5JxIMpI)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/YtMP5JxIMpI"
+   },
+   {
+    "t": "5. Upward dog (https://www.youtube.com/watch?v=zbG9LQst6EA)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zbG9LQst6EA"
+   },
+   {
+    "t": "6. Pigeon (https://www.youtube.com/watch?v=1o7awuDGzag)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=1o7awuDGzag"
+   },
+   {
+    "t": "Alternative: Figure 4 (https://www.youtube.com/shorts/ckHZyA99Das)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/ckHZyA99Das"
+   },
+   {
+    "t": "Alternative: Seated Figure 4 (https://www.youtube.com/shorts/b2FwygFSgn0)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/b2FwygFSgn0"
+   },
+   {
+    "t": "7. Seated twists (https://www.youtube.com/watch?v=Pjq54qOuE_A)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=Pjq54qOuE_A"
+   },
+   {
+    "t": "8. Hip flexor stretch (https://www.youtube.com/watch?v=DXuStgWuJV8)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=DXuStgWuJV8"
+   },
+   {
+    "t": "Alternative: Supine hip flexor stretch (can do at home on couch/bed) (https://www.youtube.com/watch?v=Z_esPBAUDhY)",
+    "i": 2,
+    "url": "https://www.youtube.com/watch?v=Z_esPBAUDhY"
+   },
+   {
+    "t": "9. Child's pose with reach (https://www.youtube.com/watch?v=FPHDSZJw3EY)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=FPHDSZJw3EY"
+   }
+  ],
+  "adaptiveCoach": ""
+ },
  "fit-6-1": {
   "tab": "Fit Wk6 Wo1",
   "erg": [
@@ -308,6 +473,170 @@
    }
   ],
   "adaptiveCoach": "Evan Rea"
+ },
+ "fit-6-2": {
+  "tab": "Fit Wk6 Wo2",
+  "erg": [
+   {
+    "label": "UT2 / TR",
+    "url": "https://workout.ergdata.com/shared/ayppg3l1"
+   }
+  ],
+  "coach": [
+   "Wed PM CANX (ARC)"
+  ],
+  "focus": "Hinge",
+  "type": "UT2 U1 TR2",
+  "dynamic": [
+   "10 jumping jacks",
+   "10 seal jacks",
+   "10 pancakes",
+   "10 arm circles (5 forward, 5 back)",
+   "10 monkeys",
+   "10 I's",
+   "10 Y's",
+   "10 T's",
+   "10 Windmills",
+   "10 Around the Worlds",
+   "10 sit, spin, reach (5 each side)",
+   "10 kicks (each side)",
+   "10 Spidermans",
+   "10 push ups"
+  ],
+  "dynamicLink": "https://drive.google.com/file/d/1Y63MDfROopiRK4V9vX1bb-Rbu7gB4y7X/view",
+  "video": "https://app.coachnow.io/i/b7d058bb74/02be",
+  "form": null,
+  "warmup": [
+   {
+    "t": "PR2 athletes: + 2 - 4 spm   / PR1 athletes: + 4 - 8 spm",
+    "i": 0
+   },
+   {
+    "t": "1' @ 18 - 20 @ 1/2 pressure",
+    "i": 0
+   },
+   {
+    "t": "3 x 20 on, 5 paddle @ 18, 22, 26",
+    "i": 0
+   },
+   {
+    "t": "1' @ 18 - 20",
+    "i": 0
+   },
+   {
+    "t": "4 x 15 on, 5 paddle @ 24, 28, 30",
+    "i": 0
+   },
+   {
+    "t": "1' @ 18 -20",
+    "i": 0
+   }
+  ],
+  "workout": [
+   {
+    "t": "PR2 athletes: + 2 - 4 spm   / PR1 athletes: + 4 - 8 spm",
+    "i": 3
+   },
+   {
+    "t": "35' UT2 (easy steady state) / 10' UT1 / 3 x 2' TR2",
+    "i": 0
+   },
+   {
+    "t": "P1: 20': 4 x (2' 2', 1') @ 18, 20, 22",
+    "i": 0
+   },
+   {
+    "t": "rest = 2;",
+    "i": 0
+   },
+   {
+    "t": "P2: 15': 25 strokes on @ 24-26, 10 strokes paddle",
+    "i": 0
+   },
+   {
+    "t": "rest = 4'",
+    "i": 0
+   },
+   {
+    "t": "P3: 3 x (2' on, 1' paddle) rates = 26, 28, 26",
+    "i": 0
+   }
+  ],
+  "cooldown": [
+   {
+    "t": "5' cooldown on erg",
+    "i": 0
+   },
+   {
+    "t": "Post-cool down Stretch",
+    "i": 1
+   },
+   {
+    "t": "Hold the movements for 30 seconds",
+    "i": 1
+   },
+   {
+    "t": "1. Shoulder cross body stretch (https://www.youtube.com/shorts/aIq0fLi8iak)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/aIq0fLi8iak"
+   },
+   {
+    "t": "2. Tricep stretch (https://www.youtube.com/watch?v=zzvDO56B0HE)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zzvDO56B0HE"
+   },
+   {
+    "t": "3. Triangle stretch (https://www.youtube.com/watch?v=hY6cmXdq-Sw)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=hY6cmXdq-Sw"
+   },
+   {
+    "t": "4. Downward dog (https://www.youtube.com/shorts/YtMP5JxIMpI)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/YtMP5JxIMpI"
+   },
+   {
+    "t": "5. Upward dog (https://www.youtube.com/watch?v=zbG9LQst6EA)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zbG9LQst6EA"
+   },
+   {
+    "t": "6. Pigeon (https://www.youtube.com/watch?v=1o7awuDGzag)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=1o7awuDGzag"
+   },
+   {
+    "t": "Alternative: Figure 4 (https://www.youtube.com/shorts/ckHZyA99Das)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/ckHZyA99Das"
+   },
+   {
+    "t": "Alternative: Seated Figure 4 (https://www.youtube.com/shorts/b2FwygFSgn0)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/b2FwygFSgn0"
+   },
+   {
+    "t": "7. Seated twists (https://www.youtube.com/watch?v=Pjq54qOuE_A)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=Pjq54qOuE_A"
+   },
+   {
+    "t": "8. Hip flexor stretch (https://www.youtube.com/watch?v=DXuStgWuJV8)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=DXuStgWuJV8"
+   },
+   {
+    "t": "Alternative: Supine hip flexor stretch (can do at home on couch/bed) (https://www.youtube.com/watch?v=Z_esPBAUDhY)",
+    "i": 2,
+    "url": "https://www.youtube.com/watch?v=Z_esPBAUDhY"
+   },
+   {
+    "t": "9. Child's pose with reach (https://www.youtube.com/watch?v=FPHDSZJw3EY)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=FPHDSZJw3EY"
+   }
+  ],
+  "adaptiveCoach": "Kristin Conlin"
  },
  "comp-5-1": {
   "tab": "Comp Wk5 Wo1",

@@ -467,17 +467,22 @@
     {
      "n": 2,
      "label": "#2",
-     "kind": "Threshold",
+     "kind": "AT",
      "focus": "",
-     "workout": "3×12' AT /3'",
+     "workout": "3×12' AT /5'",
      "team": "",
      "rate": "r20–30",
      "coachAm": "Sophie Westfield",
      "coachPm": "Kari Hughes",
      "coachAdaptive": "",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "AT",
+       "url": "https://workout.ergdata.com/shared/k8efp96a"
+      }
+     ],
+     "form": "https://forms.gle/sQKrb9LEXUH8bVvP7",
+     "formLabel": "3 x 12'"
     },
     {
      "n": 3,
@@ -1892,11 +1897,16 @@
      "focus": "",
      "workout": "35' UT2, 10' UT1, 3 x (2' on, 1' paddle) r 26 28 26",
      "team": "",
-     "rate": "r18–20",
+     "rate": "",
      "coachAm": "",
      "coachPm": "?",
      "coachAdaptive": "Kristin Conlin",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2, UT1, TR",
+       "url": "https://workout.ergdata.com/shared/ayppg3l1"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
