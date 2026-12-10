@@ -317,6 +317,201 @@
   ],
   "adaptiveCoach": ""
  },
+ "comp-6-3": {
+  "tab": "Comp Wk6 Wo3",
+  "erg": [],
+  "coach": [
+   "Uncoached"
+  ],
+  "focus": "Race Prep",
+  "type": "U2 with TR2 bursts",
+  "dynamic": [
+   "10 jumping jacks",
+   "10 seal jacks",
+   "10 pancakes",
+   "10 arm circles (5 forward, 5 back)",
+   "10 monkeys",
+   "10 I's",
+   "10 Y's",
+   "10 T's",
+   "10 Windmills",
+   "10 Around the Worlds",
+   "10 sit, spin, reach (5 each side)",
+   "10 kicks (each side)",
+   "10 Spidermans",
+   "10 push ups"
+  ],
+  "dynamicLink": "https://drive.google.com/file/d/1Y63MDfROopiRK4V9vX1bb-Rbu7gB4y7X/view",
+  "video": "https://app.coachnow.io/i/b7d058bb74/02be",
+  "form": null,
+  "warmup": [
+   {
+    "t": "Pick Drill - 15 strokes each",
+    "i": 0
+   },
+   {
+    "t": "arms, arms + hips, 1/2 slide, full",
+    "i": 0
+   },
+   {
+    "t": "2' @ 18 - 20",
+    "i": 0
+   },
+   {
+    "t": "Reverse Pick Drill - 10 strokes each",
+    "i": 0
+   },
+   {
+    "t": "top 1/4, top 1/2, legs, legs+hips, full",
+    "i": 0
+   },
+   {
+    "t": "2' @ 18 - 20",
+    "i": 0
+   }
+  ],
+  "workout": [
+   {
+    "t": "P1:  20': 4 x",
+    "i": 0
+   },
+   {
+    "t": "2' @ 16 - 18",
+    "i": 3
+   },
+   {
+    "t": "2' @ 18 - 20",
+    "i": 3
+   },
+   {
+    "t": "30\" @ 24",
+    "i": 3
+   },
+   {
+    "t": "30\" @ 2k goal split",
+    "i": 3
+   },
+   {
+    "t": "rest = 3'",
+    "i": 0
+   },
+   {
+    "t": "P2: Intervals",
+    "i": 0
+   },
+   {
+    "t": "4 x 250m @ 2k goal with 1' paddle + 2' @ 18 - 22 between each 250m",
+    "i": 2
+   },
+   {
+    "t": "1st 250m:  starting 5 + power 10 + shift to 2k goal split",
+    "i": 3
+   },
+   {
+    "t": "3' (1' paddle + 2' @ 18 - 20)",
+    "i": 3
+   },
+   {
+    "t": "2nd 250m:  goal 2k split",
+    "i": 3
+   },
+   {
+    "t": "3' (1' paddle + 2' @ 18 - 20)",
+    "i": 3
+   },
+   {
+    "t": "3rd 250m:  goal 2k split with power 10 @ 125m to go",
+    "i": 3
+   },
+   {
+    "t": "3' (1' paddle + 2' @ 18 - 20)",
+    "i": 3
+   },
+   {
+    "t": "4th 250m:  goal 2k split with 100m sprint",
+    "i": 2
+   },
+   {
+    "t": "P3:  10' easy swing rowing - DON\"T SKIP THIS! - row light, row well",
+    "i": 0
+   }
+  ],
+  "cooldown": [
+   {
+    "t": "5' cooldown on erg",
+    "i": 0
+   },
+   {
+    "t": "Post-cool down Stretch",
+    "i": 1
+   },
+   {
+    "t": "Hold the movements for 30 seconds",
+    "i": 1
+   },
+   {
+    "t": "1. Shoulder cross body stretch (https://www.youtube.com/shorts/aIq0fLi8iak)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/aIq0fLi8iak"
+   },
+   {
+    "t": "2. Tricep stretch (https://www.youtube.com/watch?v=zzvDO56B0HE)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zzvDO56B0HE"
+   },
+   {
+    "t": "3. Triangle stretch (https://www.youtube.com/watch?v=hY6cmXdq-Sw)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=hY6cmXdq-Sw"
+   },
+   {
+    "t": "4. Downward dog (https://www.youtube.com/shorts/YtMP5JxIMpI)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/YtMP5JxIMpI"
+   },
+   {
+    "t": "5. Upward dog (https://www.youtube.com/watch?v=zbG9LQst6EA)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zbG9LQst6EA"
+   },
+   {
+    "t": "6. Pigeon (https://www.youtube.com/watch?v=1o7awuDGzag)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=1o7awuDGzag"
+   },
+   {
+    "t": "Alternative: Figure 4 (https://www.youtube.com/shorts/ckHZyA99Das)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/ckHZyA99Das"
+   },
+   {
+    "t": "Alternative: Seated Figure 4 (https://www.youtube.com/shorts/b2FwygFSgn0)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/b2FwygFSgn0"
+   },
+   {
+    "t": "7. Seated twists (https://www.youtube.com/watch?v=Pjq54qOuE_A)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=Pjq54qOuE_A"
+   },
+   {
+    "t": "8. Hip flexor stretch (https://www.youtube.com/watch?v=DXuStgWuJV8)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=DXuStgWuJV8"
+   },
+   {
+    "t": "Alternative: Supine hip flexor stretch (can do at home on couch/bed) (https://www.youtube.com/watch?v=Z_esPBAUDhY)",
+    "i": 2,
+    "url": "https://www.youtube.com/watch?v=Z_esPBAUDhY"
+   },
+   {
+    "t": "9. Child's pose with reach (https://www.youtube.com/watch?v=FPHDSZJw3EY)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=FPHDSZJw3EY"
+   }
+  ],
+  "adaptiveCoach": ""
+ },
  "fit-6-1": {
   "tab": "Fit Wk6 Wo1",
   "erg": [
