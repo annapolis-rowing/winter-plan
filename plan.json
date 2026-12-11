@@ -502,7 +502,7 @@
     {
      "n": 4,
      "label": "#4 (Sat Dec 12)",
-     "kind": "Saturday team",
+     "kind": "Racing",
      "focus": "",
      "workout": "2k",
      "team": "",
@@ -511,8 +511,8 @@
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
-     "form": null,
-     "formLabel": ""
+     "form": "https://forms.gle/6iSmWpSvd3QBP3DT6",
+     "formLabel": "2000m"
     }
    ]
   },
@@ -1913,7 +1913,7 @@
     {
      "n": 3,
      "label": "#3 (Sat Dec 12)",
-     "kind": "Saturday team",
+     "kind": "Racing",
      "focus": "",
      "workout": "2k or 20' test",
      "team": "",
@@ -1922,8 +1922,8 @@
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
-     "form": null,
-     "formLabel": ""
+     "form": "https://forms.gle/6iSmWpSvd3QBP3DT6",
+     "formLabel": "2000m"
     }
    ]
   },

@@ -512,6 +512,173 @@
   ],
   "adaptiveCoach": ""
  },
+ "comp-6-4": {
+  "tab": "Comp Wk6 Wo4",
+  "erg": [],
+  "coach": [
+   "Sophie Westfield"
+  ],
+  "focus": "Racing",
+  "type": "AT/TR",
+  "dynamic": [
+   "10 jumping jacks",
+   "10 seal jacks",
+   "10 pancakes",
+   "10 arm circles (5 forward, 5 back)",
+   "10 monkeys",
+   "10 I's",
+   "10 Y's",
+   "10 T's",
+   "10 Windmills",
+   "10 Around the Worlds",
+   "10 sit, spin, reach (5 each side)",
+   "10 kicks (each side)",
+   "10 Spidermans",
+   "10 push ups"
+  ],
+  "dynamicLink": "https://drive.google.com/file/d/1Y63MDfROopiRK4V9vX1bb-Rbu7gB4y7X/view",
+  "video": "https://app.coachnow.io/i/b7d058bb74/02be",
+  "form": "https://forms.gle/6iSmWpSvd3QBP3DT6",
+  "warmup": [
+   {
+    "t": "2' @ 18- 20 @ 75%",
+    "i": 0
+   },
+   {
+    "t": "3 x 20 @ 22, 24, 26 - full pressure",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   },
+   {
+    "t": "3' @ 20 - 22 @ 85%",
+    "i": 0
+   },
+   {
+    "t": "3 x 15 @ 26, 28, 30 with 5 stroke paddle between",
+    "i": 0
+   },
+   {
+    "t": "2' @ 22 - 24 @ 90%",
+    "i": 0
+   },
+   {
+    "t": "5 x 10 @ 30, 32, 34, 32, 30  w/7 stroke paddle between",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   }
+  ],
+  "workout": [
+   {
+    "t": "2000m (ensure split length is set to 500m)",
+    "i": 0
+   },
+   {
+    "t": "Suggested:",
+    "i": 0
+   },
+   {
+    "t": "(1) try to pace and negative split, i.e. get faster through the piece rather than starting too fast",
+    "i": 2
+   },
+   {
+    "t": "(2) if it feels too easy in the beginning, drop your rate and keep the power - stroke rate comes up as piece progresses",
+    "i": 2
+   },
+   {
+    "t": "(3) decide how you want to \"chunk\" it out",
+    "i": 2
+   },
+   {
+    "t": "(4) start can be 5 starting (shorter strokes) then 10 - 15 high and hard, shift to base (your goal split or a little below)",
+    "i": 2
+   },
+   {
+    "t": "(5) have fun with this - put another boat next to you in your head and race!",
+    "i": 2
+   }
+  ],
+  "cooldown": [
+   {
+    "t": "5' cooldown on erg",
+    "i": 0
+   },
+   {
+    "t": "Post-cool down Stretch",
+    "i": 1
+   },
+   {
+    "t": "Hold the movements for 30 seconds",
+    "i": 1
+   },
+   {
+    "t": "1. Shoulder cross body stretch (https://www.youtube.com/shorts/aIq0fLi8iak)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/aIq0fLi8iak"
+   },
+   {
+    "t": "2. Tricep stretch (https://www.youtube.com/watch?v=zzvDO56B0HE)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zzvDO56B0HE"
+   },
+   {
+    "t": "3. Triangle stretch (https://www.youtube.com/watch?v=hY6cmXdq-Sw)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=hY6cmXdq-Sw"
+   },
+   {
+    "t": "4. Downward dog (https://www.youtube.com/shorts/YtMP5JxIMpI)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/YtMP5JxIMpI"
+   },
+   {
+    "t": "5. Upward dog (https://www.youtube.com/watch?v=zbG9LQst6EA)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zbG9LQst6EA"
+   },
+   {
+    "t": "6. Pigeon (https://www.youtube.com/watch?v=1o7awuDGzag)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=1o7awuDGzag"
+   },
+   {
+    "t": "Alternative: Figure 4 (https://www.youtube.com/shorts/ckHZyA99Das)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/ckHZyA99Das"
+   },
+   {
+    "t": "Alternative: Seated Figure 4 (https://www.youtube.com/shorts/b2FwygFSgn0)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/b2FwygFSgn0"
+   },
+   {
+    "t": "7. Seated twists (https://www.youtube.com/watch?v=Pjq54qOuE_A)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=Pjq54qOuE_A"
+   },
+   {
+    "t": "8. Hip flexor stretch (https://www.youtube.com/watch?v=DXuStgWuJV8)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=DXuStgWuJV8"
+   },
+   {
+    "t": "Alternative: Supine hip flexor stretch (can do at home on couch/bed) (https://www.youtube.com/watch?v=Z_esPBAUDhY)",
+    "i": 2,
+    "url": "https://www.youtube.com/watch?v=Z_esPBAUDhY"
+   },
+   {
+    "t": "9. Child's pose with reach (https://www.youtube.com/watch?v=FPHDSZJw3EY)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=FPHDSZJw3EY"
+   }
+  ],
+  "adaptiveCoach": ""
+ },
  "fit-6-1": {
   "tab": "Fit Wk6 Wo1",
   "erg": [
@@ -832,6 +999,229 @@
    }
   ],
   "adaptiveCoach": "Kristin Conlin"
+ },
+ "fit-6-3": {
+  "tab": "Fit Wk6 Wo3",
+  "erg": [],
+  "coach": [
+   "Sophie Westfield"
+  ],
+  "focus": "Racing",
+  "type": "AT/TR",
+  "dynamic": [
+   "10 jumping jacks",
+   "10 seal jacks",
+   "10 pancakes",
+   "10 arm circles (5 forward, 5 back)",
+   "10 monkeys",
+   "10 I's",
+   "10 Y's",
+   "10 T's",
+   "10 Windmills",
+   "10 Around the Worlds",
+   "10 sit, spin, reach (5 each side)",
+   "10 kicks (each side)",
+   "10 Spidermans",
+   "10 push ups"
+  ],
+  "dynamicLink": "https://drive.google.com/file/d/1Y63MDfROopiRK4V9vX1bb-Rbu7gB4y7X/view",
+  "video": "https://app.coachnow.io/i/b7d058bb74/02be",
+  "form": "https://forms.gle/6iSmWpSvd3QBP3DT6",
+  "warmup": [
+   {
+    "t": "2k WARMUP",
+    "i": 0
+   },
+   {
+    "t": "2' @ 18- 20 @ 75%",
+    "i": 0
+   },
+   {
+    "t": "3 x 20 @ 22, 24, 26 - full pressure",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   },
+   {
+    "t": "3' @ 20 - 22 @ 85%",
+    "i": 0
+   },
+   {
+    "t": "3 x 15 @ 26, 28, 30 with 5 stroke paddle between",
+    "i": 0
+   },
+   {
+    "t": "2' @ 22 - 24 @ 90%",
+    "i": 0
+   },
+   {
+    "t": "5 x 10 @ 30, 32, 34, 32, 30  w/7 stroke paddle between",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   },
+   {
+    "t": "20' WARMUP",
+    "i": 0
+   },
+   {
+    "t": "3' @ 18 - 20 @ 1/2 pressure",
+    "i": 0
+   },
+   {
+    "t": "1' @ 24 - 26, full pressure",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   },
+   {
+    "t": "2' @ 18 - 20 @ 3/4 pressure",
+    "i": 0
+   },
+   {
+    "t": "3 x 20 @ 22, 24, 26 (60 strokes continuous)",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   },
+   {
+    "t": "2' @ 20 - 22 @ full pressure",
+    "i": 0
+   },
+   {
+    "t": "4 x 15 @ 26, 28, 30, 32 with 5 stroke paddle between",
+    "i": 0
+   },
+   {
+    "t": "1' paddle",
+    "i": 0
+   },
+   {
+    "t": "10 @ 32 - 34",
+    "i": 0
+   },
+   {
+    "t": "1' paddle out",
+    "i": 0
+   }
+  ],
+  "workout": [
+   {
+    "t": "2000m (ensure split length is set to 500m)",
+    "i": 0
+   },
+   {
+    "t": "Suggested:",
+    "i": 0
+   },
+   {
+    "t": "(1) try to pace and negative split, i.e. get faster through the piece rather than starting too fast",
+    "i": 2
+   },
+   {
+    "t": "(2) if it feels too easy in the beginning, drop your rate and keep the power - stroke rate comes up as piece progresses",
+    "i": 2
+   },
+   {
+    "t": "(3) decide how you want to \"chunk\" it out",
+    "i": 2
+   },
+   {
+    "t": "(4) start can be 5 starting (shorter strokes) then 10 - 15 high and hard, shift to base (your goal split or a little below)",
+    "i": 2
+   },
+   {
+    "t": "(5) have fun with this - put another boat next to you in your head and race!",
+    "i": 2
+   },
+   {
+    "t": "20' @ 22 (ensure split length is set to 4')",
+    "i": 0
+   }
+  ],
+  "cooldown": [
+   {
+    "t": "5' cooldown on erg",
+    "i": 0
+   },
+   {
+    "t": "Post-cool down Stretch",
+    "i": 1
+   },
+   {
+    "t": "Hold the movements for 30 seconds",
+    "i": 1
+   },
+   {
+    "t": "1. Shoulder cross body stretch (https://www.youtube.com/shorts/aIq0fLi8iak)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/aIq0fLi8iak"
+   },
+   {
+    "t": "2. Tricep stretch (https://www.youtube.com/watch?v=zzvDO56B0HE)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zzvDO56B0HE"
+   },
+   {
+    "t": "3. Triangle stretch (https://www.youtube.com/watch?v=hY6cmXdq-Sw)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=hY6cmXdq-Sw"
+   },
+   {
+    "t": "4. Downward dog (https://www.youtube.com/shorts/YtMP5JxIMpI)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/YtMP5JxIMpI"
+   },
+   {
+    "t": "5. Upward dog (https://www.youtube.com/watch?v=zbG9LQst6EA)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zbG9LQst6EA"
+   },
+   {
+    "t": "6. Pigeon (https://www.youtube.com/watch?v=1o7awuDGzag)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=1o7awuDGzag"
+   },
+   {
+    "t": "Alternative: Figure 4 (https://www.youtube.com/shorts/ckHZyA99Das)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/ckHZyA99Das"
+   },
+   {
+    "t": "Alternative: Seated Figure 4 (https://www.youtube.com/shorts/b2FwygFSgn0)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/b2FwygFSgn0"
+   },
+   {
+    "t": "7. Seated twists (https://www.youtube.com/watch?v=Pjq54qOuE_A)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=Pjq54qOuE_A"
+   },
+   {
+    "t": "8. Hip flexor stretch (https://www.youtube.com/watch?v=DXuStgWuJV8)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=DXuStgWuJV8"
+   },
+   {
+    "t": "Alternative: Supine hip flexor stretch (can do at home on couch/bed) (https://www.youtube.com/watch?v=Z_esPBAUDhY)",
+    "i": 2,
+    "url": "https://www.youtube.com/watch?v=Z_esPBAUDhY"
+   },
+   {
+    "t": "9. Child's pose with reach (https://www.youtube.com/watch?v=FPHDSZJw3EY)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=FPHDSZJw3EY"
+   }
+  ],
+  "adaptiveCoach": ""
  },
  "comp-5-1": {
   "tab": "Comp Wk5 Wo1",
