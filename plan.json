@@ -526,7 +526,7 @@
      "n": 1,
      "label": "#1",
      "kind": "UT2/UT1",
-     "focus": "",
+     "focus": "Slide Control",
      "workout": "35' UT2, 25' UT1",
      "team": "",
      "rate": "",
@@ -545,7 +545,7 @@
     {
      "n": 2,
      "label": "#2",
-     "kind": "Threshold",
+     "kind": "AT",
      "focus": "",
      "workout": "4 x 10' AT /4'",
      "team": "",
@@ -553,9 +553,14 @@
      "coachAm": "Kari Hughes",
      "coachPm": "Kari Hughes",
      "coachAdaptive": "",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "AT",
+       "url": "https://workout.ergdata.com/shared/pjxeqcz8"
+      }
+     ],
+     "form": "https://forms.gle/YnLVZzJxAnaQ7KYk7",
+     "formLabel": "4 x 10'"
     },
     {
      "n": 3,
@@ -1942,7 +1947,7 @@
      "n": 1,
      "label": "#1",
      "kind": "UT1, TR",
-     "focus": "",
+     "focus": "Slide Control",
      "workout": "25' UT1 + 2 x (3 x (90\" on, 30\" off) )",
      "team": "",
      "rate": "",
@@ -1961,15 +1966,20 @@
     {
      "n": 2,
      "label": "#2",
-     "kind": "UT2",
+     "kind": "UT2, AT",
      "focus": "",
-     "workout": "45' UT2",
+     "workout": "30' UT2 + 2 x 8' AT",
      "team": "",
      "rate": "",
      "coachAm": "",
      "coachPm": "Pascal/Jay Evans",
      "coachAdaptive": "Kristin Conlin",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2, AT",
+       "url": "https://workout.ergdata.com/shared/dopdoqs7"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
