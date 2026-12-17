@@ -345,6 +345,201 @@
   ],
   "adaptiveCoach": ""
  },
+ "comp-7-3": {
+  "tab": "Comp Wk7 Wo3",
+  "erg": [],
+  "coach": [
+   "Uncoached"
+  ],
+  "focus": "Race Prep",
+  "type": "U2 with TR2 bursts",
+  "dynamic": [
+   "10 jumping jacks",
+   "10 seal jacks",
+   "10 pancakes",
+   "10 arm circles (5 forward, 5 back)",
+   "10 monkeys",
+   "10 I's",
+   "10 Y's",
+   "10 T's",
+   "10 Windmills",
+   "10 Around the Worlds",
+   "10 sit, spin, reach (5 each side)",
+   "10 kicks (each side)",
+   "10 Spidermans",
+   "10 push ups"
+  ],
+  "dynamicLink": "https://drive.google.com/file/d/1Y63MDfROopiRK4V9vX1bb-Rbu7gB4y7X/view",
+  "video": "https://app.coachnow.io/i/b7d058bb74/02be",
+  "form": null,
+  "warmup": [
+   {
+    "t": "Pick Drill - 15 strokes each",
+    "i": 0
+   },
+   {
+    "t": "arms, arms + hips, 1/2 slide, full",
+    "i": 0
+   },
+   {
+    "t": "1' @ 18 - 20",
+    "i": 0
+   },
+   {
+    "t": "Reverse Pick Drill - 10 strokes each",
+    "i": 0
+   },
+   {
+    "t": "top 1/4, top 1/2, legs, legs+hips, full",
+    "i": 0
+   },
+   {
+    "t": "1' @ 18 - 20",
+    "i": 0
+   }
+  ],
+  "workout": [
+   {
+    "t": "The joy and benefit of rowing ONE LONG PIECE",
+    "i": 0
+   },
+   {
+    "t": "Workout:  45' at UT2 pace",
+    "i": 0
+   },
+   {
+    "t": "on the training plan app is a new section 'Meters' (next to Zones), tap it",
+    "i": 3
+   },
+   {
+    "t": "input 45 minutes for time and your UT2 goal 500m split in the Goal Split box",
+    "i": 3
+   },
+   {
+    "t": "the calculator will give you the total meters to program into the erg - stick the split and you will finish in 45'!",
+    "i": 3
+   },
+   {
+    "t": "There is a great deal of value in clicking down meters rather than rowing for time.  If you stick with the split, you will finish on time.  If you let go of the",
+    "i": 0
+   },
+   {
+    "t": "split, then you finish later.",
+    "i": 0
+   },
+   {
+    "t": "However.... DO NOT go significantly faster just because you want to finish sooner - you should be close to your split - work to row it well",
+    "i": 0
+   },
+   {
+    "t": "BW1:  20' Upper / Lower / Core",
+    "i": 0
+   },
+   {
+    "t": "3 x 30s : Bodyweight Squat / Reverse Lunge / (low) Squat Jump; 20s rest",
+    "i": 0
+   },
+   {
+    "t": "30s rest",
+    "i": 0
+   },
+   {
+    "t": "3 x 30s Push Up / 30s Plank Pike Reach / 20s Tricep Push Up; 20s rest",
+    "i": 0
+   },
+   {
+    "t": "30s rest",
+    "i": 0
+   },
+   {
+    "t": "3 x 30s Dead Bug / 30s Crunch / 20s Bicycle; 20s rest",
+    "i": 0
+   },
+   {
+    "t": "20s rest",
+    "i": 0
+   },
+   {
+    "t": "AMRAP: 4 x In & Out Squat / Burpee / Mountain Climber",
+    "i": 0
+   }
+  ],
+  "cooldown": [
+   {
+    "t": "5' cooldown on erg",
+    "i": 0
+   },
+   {
+    "t": "Post-cool down Stretch",
+    "i": 1
+   },
+   {
+    "t": "Hold the movements for 30 seconds",
+    "i": 1
+   },
+   {
+    "t": "1. Shoulder cross body stretch (https://www.youtube.com/shorts/aIq0fLi8iak)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/aIq0fLi8iak"
+   },
+   {
+    "t": "2. Tricep stretch (https://www.youtube.com/watch?v=zzvDO56B0HE)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zzvDO56B0HE"
+   },
+   {
+    "t": "3. Triangle stretch (https://www.youtube.com/watch?v=hY6cmXdq-Sw)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=hY6cmXdq-Sw"
+   },
+   {
+    "t": "4. Downward dog (https://www.youtube.com/shorts/YtMP5JxIMpI)",
+    "i": 1,
+    "url": "https://www.youtube.com/shorts/YtMP5JxIMpI"
+   },
+   {
+    "t": "5. Upward dog (https://www.youtube.com/watch?v=zbG9LQst6EA)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=zbG9LQst6EA"
+   },
+   {
+    "t": "6. Pigeon (https://www.youtube.com/watch?v=1o7awuDGzag)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=1o7awuDGzag"
+   },
+   {
+    "t": "Alternative: Figure 4 (https://www.youtube.com/shorts/ckHZyA99Das)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/ckHZyA99Das"
+   },
+   {
+    "t": "Alternative: Seated Figure 4 (https://www.youtube.com/shorts/b2FwygFSgn0)",
+    "i": 2,
+    "url": "https://www.youtube.com/shorts/b2FwygFSgn0"
+   },
+   {
+    "t": "7. Seated twists (https://www.youtube.com/watch?v=Pjq54qOuE_A)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=Pjq54qOuE_A"
+   },
+   {
+    "t": "8. Hip flexor stretch (https://www.youtube.com/watch?v=DXuStgWuJV8)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=DXuStgWuJV8"
+   },
+   {
+    "t": "Alternative: Supine hip flexor stretch (can do at home on couch/bed) (https://www.youtube.com/watch?v=Z_esPBAUDhY)",
+    "i": 2,
+    "url": "https://www.youtube.com/watch?v=Z_esPBAUDhY"
+   },
+   {
+    "t": "9. Child's pose with reach (https://www.youtube.com/watch?v=FPHDSZJw3EY)",
+    "i": 1,
+    "url": "https://www.youtube.com/watch?v=FPHDSZJw3EY"
+   }
+  ],
+  "adaptiveCoach": ""
+ },
  "fit-7-1": {
   "tab": "Fit Wk7 Wo1",
   "erg": [
