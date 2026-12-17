@@ -107,7 +107,7 @@ td.num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums;white-spa
 .calc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
 .calc label{font-weight:600}
 .calc input{font:500 18px var(--mono);width:110px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
-.mcalc .mf{display:grid;gap:4px}
+.mcalc .mf{display:grid;gap:4px}.mcalc #m-min,.mcalc #m-sec{width:84px}
 .mout{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .mnum{font:700 40px/1 var(--display);color:var(--accent);margin-bottom:4px}.mnum:empty{display:none}
 section[id]{scroll-margin-top:calc(110px + env(safe-area-inset-top,0px))}
@@ -224,7 +224,8 @@ details summary{cursor:pointer;font-weight:600}
   <h2>Meters calculator</h2>
   <p>Enter the length of a piece and your goal split to see how many meters to aim for.</p>
   <div class="calc mcalc">
-    <div class="mf"><label for="m-min">Minutes</label><input id="m-min" inputmode="decimal" autocomplete="off" placeholder="10" maxlength="6"></div>
+    <div class="mf"><label for="m-min">Minutes</label><input id="m-min" inputmode="numeric" autocomplete="off" placeholder="10" maxlength="3"></div>
+    <div class="mf"><label for="m-sec">Seconds</label><input id="m-sec" inputmode="numeric" autocomplete="off" placeholder="00" maxlength="2"></div>
     <div class="mf"><label for="m-split">Goal split</label><input id="m-split" inputmode="decimal" autocomplete="off" placeholder="2:12" maxlength="7" aria-describedby="m-note"></div>
   </div>
   <div class="mout" role="status" aria-live="polite"><div class="mnum" id="m-num"></div><div class="muted" id="m-note"></div></div>
@@ -421,20 +422,20 @@ document.querySelectorAll("[data-test]").forEach(b=>b.addEventListener("click",(
 zones();
 
 // meters calculator: meters = piece time / split x 500
-const mMin=document.getElementById("m-min"), mSplit=document.getElementById("m-split");
-function pieceMin(v){v=v.trim().replace(",",".");const m=v.match(/^(\d{1,3}):([0-5]\d)$/);
-  return m?+m[1]+(+m[2])/60:/^(\d+\.?\d*|\.\d+)$/.test(v)?+v:null}
+const mMin=document.getElementById("m-min"), mSec=document.getElementById("m-sec"), mSplit=document.getElementById("m-split");
 function meters(){
-  const a=mMin.value.trim(), b=mSplit.value.trim(), t=pieceMin(a), s=parse(b);
+  const a=mMin.value.trim(), c=mSec.value.trim(), b=mSplit.value.trim(), s=parse(b);
   const num=document.getElementById("m-num"), note=document.getElementById("m-note");
   num.textContent="";
-  if(a&&!t){note.textContent="Enter the piece length in minutes, e.g. 10 or 7.5";return}
+  if(!/^\d*$/.test(a)||!/^\d*$/.test(c)){note.textContent="Use whole numbers. For 2 and a half minutes, enter 2 minutes and 30 seconds.";return}
+  if(+c>59){note.textContent="Seconds should be 59 or less.";return}
   if(b&&!s){note.textContent="Enter the split as m:ss, or just the digits, e.g. 212 for 2:12";return}
-  if(!a||!b){note.textContent="Split is your time per 500m. Type it as 2:12 or just 212.";return}
-  num.textContent=`${Math.round(t*60/s*500).toLocaleString("en-US")} meters`;
-  note.textContent=`${a.includes(":")?a:+t.toFixed(2)} ${t===1?"minute":"minutes"} at ${fmt1(s)} per 500m`;
+  const t=+a*60+ +c;
+  if(!t||!b){note.textContent="Split is your time per 500m. Type it as 2:12 or just 212.";return}
+  num.textContent=`${Math.round(t/s*500).toLocaleString("en-US")} meters`;
+  note.textContent=`${fmt(t)} piece at ${fmt1(s)} per 500m`;
 }
-[mMin,mSplit].forEach(x=>x.addEventListener("input",meters));
+[mMin,mSec,mSplit].forEach(x=>x.addEventListener("input",meters));
 meters();
 // coaches' check-in (Attendance tab via Google Apps Script)
 (function(){
