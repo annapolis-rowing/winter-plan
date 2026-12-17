@@ -584,13 +584,13 @@
      "focus": "",
      "workout": "4 x 1250m; equal rest",
      "team": "",
-     "rate": "r24, 26, 28, 30",
+     "rate": "",
      "coachAm": "Pascal Evans",
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
-     "form": null,
-     "formLabel": ""
+     "form": "https://forms.gle/6hyH2miDgumgTXHT6",
+     "formLabel": "4 x 1250m"
     }
    ]
   },
@@ -1990,13 +1990,13 @@
      "focus": "",
      "workout": "4 x 1250m; equal rest",
      "team": "",
-     "rate": "r22, 24, 26, 28",
+     "rate": "",
      "coachAm": "Pascal Evans",
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
-     "form": null,
-     "formLabel": ""
+     "form": "https://forms.gle/6hyH2miDgumgTXHT6",
+     "formLabel": "4 x 1250m"
     }
    ]
   },
