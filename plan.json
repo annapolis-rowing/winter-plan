@@ -634,7 +634,12 @@
      "coachAm": "Kari Hughes",
      "coachPm": "Kari Hughes",
      "coachAdaptive": "",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2",
+       "url": "https://workout.ergdata.com/shared/jeziywax"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
@@ -647,7 +652,7 @@
      "team": "",
      "rate": "",
      "coachAm": "Kari Hughes",
-     "coachPm": "Kari Hughes",
+     "coachPm": "Uncoached",
      "coachAdaptive": "",
      "erg": [],
      "form": null,
@@ -676,7 +681,7 @@
      "workout": "4×4' TR /3'",
      "team": "New Year same clock: each team sets a meters goal based up on 11/21 workout and tries to beat it",
      "rate": "",
-     "coachAm": "",
+     "coachAm": "Kari Hughes",
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
