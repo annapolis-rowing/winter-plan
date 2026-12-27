@@ -646,7 +646,7 @@
     {
      "n": 2,
      "label": "#2",
-     "kind": "Threshold",
+     "kind": "AT",
      "focus": "",
      "workout": "3×8' AT /3'",
      "team": "",
@@ -654,16 +654,21 @@
      "coachAm": "Kari Hughes",
      "coachPm": "Uncoached",
      "coachAdaptive": "",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "AT",
+       "url": "https://workout.ergdata.com/shared/b4jywqrr"
+      }
+     ],
+     "form": "https://forms.gle/N5kaCRZiWAHHjmWS7",
+     "formLabel": "3 x 8'"
     },
     {
      "n": 3,
      "label": "#3",
      "kind": "UT2, BW",
      "focus": "",
-     "workout": "25' UT2 + 20' body-weight circuit",
+     "workout": "30' UT2 + 20' body-weight circuit",
      "team": "",
      "rate": "",
      "coachAm": "Uncoached",
@@ -678,15 +683,15 @@
      "label": "#4 (Sat Jan 2)",
      "kind": "Saturday team",
      "focus": "",
-     "workout": "4×4' TR /3'",
-     "team": "New Year same clock: each team sets a meters goal based up on 11/21 workout and tries to beat it",
+     "workout": "5×4' TR /3'",
+     "team": "",
      "rate": "",
      "coachAm": "Kari Hughes",
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
-     "form": null,
-     "formLabel": ""
+     "form": "https://forms.gle/6UeDWdBkSZezYsSe6",
+     "formLabel": "5 x 4'"
     }
    ]
   },
@@ -716,7 +721,7 @@
      "label": "#2",
      "kind": "Threshold",
      "focus": "",
-     "workout": "3×15' AT r22 /3'",
+     "workout": "3×12' AT r22 /3'",
      "team": "",
      "rate": "",
      "coachAm": "",
@@ -746,8 +751,8 @@
      "label": "#4 (Sat Jan 9)",
      "kind": "Saturday team",
      "focus": "",
-     "workout": "8 x 500m / 3'30\" pace: goal 2k - 1",
-     "team": "mixed teams, switching ergs, closest to goal wins",
+     "workout": "8 x 500m / 90\" pace: goal 2k - 1",
+     "team": "",
      "rate": "",
      "coachAm": "",
      "coachPm": "",
@@ -814,8 +819,8 @@
      "label": "#4 (Sat Jan 16)",
      "kind": "Saturday team",
      "focus": "",
-     "workout": "3×1000m TR /4'",
-     "team": "mixed teams, switching ergs, fastest time wins",
+     "workout": "5×1000m TR /4'",
+     "team": "",
      "rate": "",
      "coachAm": "",
      "coachPm": "",
@@ -2037,47 +2042,57 @@
     {
      "n": 1,
      "label": "#1",
-     "kind": "UT2, UT1, BW",
+     "kind": "UT2 UT1 TR",
      "focus": "",
-     "workout": "10' UT2 + 10 UT1 + 20' body-weight circuit",
+     "workout": "15' UT2 + 10 UT1 + 10 x (40\" @ 28, 20\" paddle)",
      "team": "",
      "rate": "",
      "coachAm": "Kari Hughes",
      "coachPm": "Kari Hughes",
      "coachAdaptive": "??",
-     "erg": [],
+     "erg": [
+      {
+       "label": "UT2 UT1 TR",
+       "url": "https://workout.ergdata.com/shared/m6jv3pg3"
+      }
+     ],
      "form": null,
      "formLabel": ""
     },
     {
      "n": 2,
      "label": "#2",
-     "kind": "UT2, BW",
+     "kind": "UT2, AT",
      "focus": "",
-     "workout": "30' UT2 + 20' body-weight circuit",
+     "workout": "30' UT2 + 2 x 10' AT",
      "team": "",
      "rate": "",
      "coachAm": "",
      "coachPm": "Kari Hughes",
      "coachAdaptive": "Kristin Conlin",
-     "erg": [],
-     "form": null,
-     "formLabel": ""
+     "erg": [
+      {
+       "label": "UT2, AT",
+       "url": "https://workout.ergdata.com/shared/iarkvybh"
+      }
+     ],
+     "form": "https://forms.gle/hEJMWjYQTfQKgAeWA",
+     "formLabel": "2 x 10'"
     },
     {
-     "n": 3,
-     "label": "#3 (Sat Jan 2)",
+     "n": 4,
+     "label": "#4 (Sat Jan 2)",
      "kind": "Saturday team",
      "focus": "",
-     "workout": "4×4' TR /3'",
-     "team": "New Year same clock: each team sets a meters goal based up on 11/21 workout and tries to beat it",
+     "workout": "5×4' TR /3'",
+     "team": "",
      "rate": "",
-     "coachAm": "",
+     "coachAm": "Kari Hughes",
      "coachPm": "",
      "coachAdaptive": "",
      "erg": [],
-     "form": null,
-     "formLabel": ""
+     "form": "https://forms.gle/6UeDWdBkSZezYsSe6",
+     "formLabel": "5 x 4'"
     }
    ]
   },
@@ -2090,7 +2105,7 @@
     {
      "n": 1,
      "label": "#1",
-     "kind": "UT2",
+     "kind": "",
      "focus": "",
      "workout": "40' UT2",
      "team": "",
